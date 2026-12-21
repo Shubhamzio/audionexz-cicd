@@ -1092,7 +1092,7 @@ const Home = () => {
 
         <div className="audionexz-home__testimonials-container">
           <h4 className="audionexz-home__testimonials-subtitle">
-            TESTIMONIALS
+            TESTIMONIALS Section
           </h4>
           <h2 className="audionexz-home__testimonials-heading">
             Client{" "}
