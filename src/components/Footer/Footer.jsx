@@ -189,7 +189,7 @@ const Footer = () => {
 
             <div className="anxFooterMain__newsletter">
               <p className="anxFooterMain__newsletterText">
-                Stay updated with our latest projects and news
+                Stay updated with our latest projects and news !
               </p>
             </div>
           </div>
